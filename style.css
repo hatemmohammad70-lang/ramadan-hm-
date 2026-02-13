@@ -1,0 +1,181 @@
+@page {
+    size: A4;
+    margin: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eee;
+}
+
+.page {
+    width: 210mm;
+    height: 297mm;
+    margin: 0 auto;
+    padding: 16mm 14mm;
+    background:
+        radial-gradient(900px 600px at 20% 10%, rgba(255, 214, 224, 0.55), transparent 60%),
+        radial-gradient(900px 700px at 80% 30%, rgba(214, 235, 230, 0.60), transparent 55%),
+        linear-gradient(180deg, #fff7f4 0%, #f3efe9 60%, #efe7df 100%);
+    color: #1e1a16;
+    overflow: hidden;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    gap: 10mm;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 160px;
+    height: auto;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 6px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.brandName {
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.brandTag {
+    margin-top: 4px;
+    font-size: 12px;
+    opacity: .75;
+}
+
+.qrBox {
+    width: 58mm;
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 16px;
+    padding: 10mm 7mm;
+    text-align: center;
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.08);
+}
+
+.qrTitle {
+    font-weight: 900;
+    margin-bottom: 6mm;
+}
+
+.qrBox img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+.qrHandle {
+    margin-top: 6mm;
+    font-size: 12px;
+    font-weight: 900;
+    opacity: .85;
+}
+
+.hero {
+    margin-top: 10mm;
+    text-align: center;
+}
+
+.pill {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(30, 26, 22, 0.08);
+    font-weight: 900;
+    margin-bottom: 8mm;
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: 18px;
+    opacity: .9;
+}
+
+.hero h2 {
+    margin: 6mm 0 4mm;
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.hero p {
+    margin: 0 auto;
+    max-width: 160mm;
+    line-height: 1.9;
+    opacity: .85;
+}
+
+.subnote {
+    margin-top: 6mm;
+    font-size: 12px;
+    opacity: .7;
+}
+
+.card {
+    margin-top: 12mm;
+    background: rgba(255, 255, 255, 0.82);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 18px;
+    padding: 10mm;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.08);
+}
+
+.cardTitle {
+    font-weight: 900;
+    font-size: 16px;
+    margin-bottom: 8mm;
+}
+
+.table {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1.2fr .6fr 1fr 1fr 1fr;
+    gap: 6px;
+}
+
+.row>div {
+    padding: 10px 8px;
+    border-radius: 12px;
+    text-align: center;
+    background: rgba(30, 26, 22, 0.05);
+    font-size: 12.5px;
+}
+
+.row.head>div {
+    background: rgba(255, 214, 224, 0.6);
+    font-weight: 900;
+}
+
+.bottom {
+    margin-top: 8mm;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    opacity: .85;
+}
+
+.heroBanner img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 20px;
+}
